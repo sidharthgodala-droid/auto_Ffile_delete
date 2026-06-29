@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37327.17
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Filedelete", "Filedelete\Filedelete.csproj", "{1E107256-4D32-431E-AEB6-29FE41676107}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E107256-4D32-431E-AEB6-29FE41676107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E107256-4D32-431E-AEB6-29FE41676107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E107256-4D32-431E-AEB6-29FE41676107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E107256-4D32-431E-AEB6-29FE41676107}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03C2F34F-1AD0-4889-BF39-647691B823E9}
+	EndGlobalSection
+EndGlobal
