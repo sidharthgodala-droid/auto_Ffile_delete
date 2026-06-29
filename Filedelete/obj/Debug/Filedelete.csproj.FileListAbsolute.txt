@@ -1,0 +1,7 @@
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\bin\Debug\Filedelete.exe.config
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\bin\Debug\Filedelete.exe
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\bin\Debug\Filedelete.pdb
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\obj\Debug\Filedelete.csproj.AssemblyReference.cache
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\obj\Debug\Filedelete.csproj.CoreCompileInputs.cache
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\obj\Debug\Filedelete.exe
+C:\Users\sidharth\source\repos\Filedelete\Filedelete\obj\Debug\Filedelete.pdb
